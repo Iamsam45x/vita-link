@@ -355,6 +355,24 @@ const Appointments = () => {
           </Card>
         )}
 
+        {/* Get Started Now Button */}
+        <div className="mt-12 bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl p-8 border border-primary/20">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="space-y-2">
+              <h3 className="text-2xl font-bold text-foreground">Ready to get started?</h3>
+              <p className="text-muted-foreground">Sign in to your student account to manage your appointments</p>
+            </div>
+            <Button
+              variant="hero"
+              size="lg"
+              onClick={() => navigate("/login")}
+              className="px-8 h-12 whitespace-nowrap"
+            >
+              Get Started Now
+            </Button>
+          </div>
+        </div>
+
         {/* Book New Appointment FAB */}
         <div className="fixed bottom-8 right-8">
           <Button
