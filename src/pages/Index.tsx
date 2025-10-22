@@ -35,8 +35,14 @@ const Index = () => {
   const handleFeatureClick = (feature: string) => {
     setActiveFeature(feature);
 
+    // Navigate to login page for Get Started
+    if (feature === "Get Started") {
+      navigate("/login");
+      return;
+    }
+
     // Navigate to appointments page when relevant features are clicked
-    if (feature === "Appointment Booking" || feature === "Book Appointment" || feature === "Get Started") {
+    if (feature === "Appointment Booking" || feature === "Book Appointment") {
       navigate("/appointments");
       return;
     }
