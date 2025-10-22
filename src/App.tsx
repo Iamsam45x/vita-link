@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import Appointments from "./pages/Appointments";
 import Login from "./pages/Login";
+import NutritionalSupport from "./pages/NutritionalSupport";
 import MentalHealth from "./pages/MentalHealth";
 import MedicineDelivery from "./pages/MedicineDelivery";
 import MedicationReminders from "./pages/MedicationReminders";
