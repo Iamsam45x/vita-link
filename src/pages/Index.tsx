@@ -34,7 +34,13 @@ const Index = () => {
 
   const handleFeatureClick = (feature: string) => {
     setActiveFeature(feature);
-    
+
+    // Navigate to login page for Get Started
+    if (feature === "Get Started") {
+      navigate("/login");
+      return;
+    }
+
     // Navigate to appointments page when relevant features are clicked
     if (feature === "Appointment Booking" || feature === "Book Appointment") {
       navigate("/appointments");
@@ -58,7 +64,13 @@ const Index = () => {
       navigate("/medication-reminders");
       return;
     }
-    
+
+    // Navigate to nutritional support page
+    if (feature === "Nutritional Support") {
+      navigate("/nutritional-support");
+      return;
+    }
+
     toast({
       title: `${feature} Selected`,
       description: `Opening ${feature.toLowerCase()} interface...`,
